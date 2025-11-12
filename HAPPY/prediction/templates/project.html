@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Or Not</title>
+</head>
+<body>
+    <h1 align="center">Happy Or Not</h1>
+    <form method="post">
+        {% csrf_token %}
+        <table align="center">
+            <tr>
+                <td>Infoavail:</td>
+                <td><input type="number" name="infoavail" step="any"></td>
+            </tr>
+            <tr>
+                <td>Housecost:</td>
+                <td><input type="number" name="housecost" step="any"></td>
+            </tr>
+            <tr>
+                <td>Policetrust:</td>
+                <td><input type="number" name="policetrust" step="any"></td>
+            </tr>
+            <tr>
+                <td>Events:</td>
+                <td><input type="number" name="Events" step="any"></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <button type="submit">Predict</button>
+                </td>
+            </tr>
+            <tr align="center">
+                <td>Prediction Result:</td>
+                <td>{{ Result.0 }}</td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
